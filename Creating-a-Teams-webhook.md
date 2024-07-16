@@ -2,8 +2,6 @@
 
 ![teams webhook example](https://github.com/user-attachments/assets/8293b5ed-6f09-4707-90db-7309c803b773)
 
----
-
 # Setup instructions
 
 To create a Teams webhook, you need to use the "Workflows" app in Teams.
