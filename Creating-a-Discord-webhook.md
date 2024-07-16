@@ -1,5 +1,3 @@
-# Discord Webhooks
-
 You will need to be an administrator on the Discord server that you are adding the webhook to, or you will need explicit "Manage Webhooks" permissions on your account or role.
 
 1. Go into server settings
