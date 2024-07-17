@@ -1,5 +1,9 @@
 Welcome to the Respotter wiki!
 
+## Deployment and configuration
+
+For detailed information on configuration options, please refer to the [deployment documentation](https://github.com/lawndoc/Respotter/wiki/Deploying-Respotter).
+ 
 ## Creating webhooks
 
 To receive alerts from Respotter, you can set up webhooks in the following collaboration apps:
