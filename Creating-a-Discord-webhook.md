@@ -1,6 +1,6 @@
 # Example webhook message
 
-![example discord message](https://github.com/user-attachments/assets/1363ece0-2e29-4bb1-a296-e678e4ab9fd7)
+![example discord message](https://github.com/user-attachments/assets/8e603bce-511e-4c9a-a798-f1784bc92155)
 
 # Setup instructions
 You will need to be an administrator on the Discord server that you are adding the webhook to, or you will need explicit "Manage Webhooks" permissions on your account or role.
