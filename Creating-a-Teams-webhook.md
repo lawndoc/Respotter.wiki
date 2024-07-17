@@ -1,6 +1,6 @@
 # Example webhook message
 
-![teams webhook example](https://github.com/user-attachments/assets/8293b5ed-6f09-4707-90db-7309c803b773)
+![example message screenshot](https://github.com/user-attachments/assets/9d1aaec9-9ce2-4606-8c6f-08abfa45bad9)
 
 # Setup instructions
 
