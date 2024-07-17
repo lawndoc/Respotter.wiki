@@ -25,7 +25,13 @@ By bind mounting those locations to a local directory, you can edit `config.json
 
 ## Configuration
 
-There are various configuration options you can set when launching Respotter. Each option is described in detail below:
+There are various configuration options you can set when launching Respotter. You can set these options in `config.json` or pass them in as a command line argument (use the `-h` flag to see all command line flags).
+
+The order of precedence for configuration overrides is:
+
+Defaults < Config File < CLI Arguments
+
+Each option is described in detail below:
 
 | Variable | Default | Description |
 | -------- | ------- | ----------- |
