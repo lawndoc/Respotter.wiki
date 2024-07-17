@@ -35,7 +35,6 @@ Each option is described in detail below:
 
 | Variable | Default | Description |
 | -------- | ------- | ----------- |
-| __delay__ | `30` | time in seconds to wait between sending scans for Responder |
 | __discord_webhook__ | `""` | URL for Discord webhook to receive alerts from Respotter |
 | __exclude__ | `""` | comma separated list of protocols to exclude from Responder scans -- options are `llmnr,mdns,nbns` |
 | __hostname__ | `"Loremipsumdolorsitamet"` | fake hostname to query when scanning for Responder -- it's recommended to set to a more believable hostname |
@@ -43,5 +42,4 @@ Each option is described in detail below:
 | __subnet__ | `""` | local subnet for the container host in CIDR notation -- required for Netbios (nbns) scans |
 | __syslog_address__ | `""` | hostname or IP of syslog server to receive alerts from Respotter |
 | __teams_webhook__ | `""` | URL for Teams webhook to receive alerts from Respotter |
-| __timeout__ | `1` | time in seconds to wait for a response to our Responder scans |
 | __verbosity__ | `2` | log level (0-Critical, 1-Error, 2-Warning, 3-Informational, 4-Debug) |
