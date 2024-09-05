@@ -7,10 +7,14 @@ This repository includes an example `docker-compose.yaml` file in the root of th
 ```yaml
 version: "3.9"
 services:
-  plexms:
+  respotter:
     container_name: respotter
     image: ghcr.io/lawndoc/respotter:latest
     network_mode: host
+    cap_add:
+      - NET_RAW
+    security_opt:
+      - label:disable
     restart: always
     volumes:
       - ./config:/config
@@ -19,9 +23,11 @@ services:
 
 The container image will use `/config/config.json` as the default configuration file and `/state/state.json` as the default state file.
 
-`network_mode: host` is required so that Respotter can perform privileged socket operations when crafting and sniffing UDP network packets.
+`network_mode: host` and `cap_add: NET_RAW` are required so that Respotter can perform privileged socket operations when crafting and sniffing UDP network packets.
 
-By bind mounting those locations to a local directory, you can edit `config.json` to include your arguments and persist `state.json` across container restarts to remember which hosts have already triggered alerts.
+`security_opt: label:disable` is needed to fix deployment issues on servers with SELinux.
+
+The volume bind mounts allow you to edit `config.json` to include your arguments and persist `state.json` across container restarts to remember which hosts have already triggered alerts.
 
 ## Configuration
 
